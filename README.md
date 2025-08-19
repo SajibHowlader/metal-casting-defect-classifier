@@ -1,0 +1,1 @@
+Python CV pipeline for metal casting quality control. Trains a binary image classifier to label images as defect or okay. Includes clean data layout, train/eval/predict scripts, CLI inference, and metrics (accuracy, precision/recall, F1, confusion matrix).
